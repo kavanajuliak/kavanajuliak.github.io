@@ -53,3 +53,7 @@ showPostsSummary = true
     title = "contact me"
     url = "/contact "
     weight = 3
+
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
