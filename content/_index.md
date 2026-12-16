@@ -1,1 +1,1 @@
-This is a demo hi im kavana
+I am an interdisciplinary research practitioner, with experience primarily in social protection. My expertise spans evaluation design, audience and stakeholder research, data system development and organizational capacity building, with strong technical skills in data analysis and visualization. I have also led research focusing on citizen life journeys and their experience in interacting with government interfaces. I am interested in applying intersectional thinking to understand and contribute to sustainable urban transformation.
