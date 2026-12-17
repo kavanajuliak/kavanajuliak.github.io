@@ -17,7 +17,7 @@ What does it really take for a citizen to navigate India's social protection eco
 [Read the report](https://indusaction.org/wp-content/uploads/2026/05/Indus-Action_Admin-Burden_DIGITAL_24.04.26_compressed.pdf)
 
 ### Making Water Available in a Slum Resettlement Area in Laggere
-*Indian Institute for Human Settlements, · August – December 2024*
+*Indian Institute for Human Settlements, August – December 2024*
 
 ![practica](practica.png)
 
