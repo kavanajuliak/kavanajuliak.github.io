@@ -27,7 +27,7 @@ defaultContentLanguageInSubdir = false
 
 [params]
 theme = "auto"
-palette = "eink"
+palette = "catpuccin"
 showThemeNotice = true
 showPostsSummary = true
 
@@ -46,13 +46,6 @@ showPostsSummary = true
     title = "projects"
     url = "/projects"
     weight = 2
-
-  [[menu.main]]
-    identifier = "contact me"
-    name = "contact me"
-    title = "contact me"
-    url = "/contact "
-    weight = 3
 
 [caches]
   [caches.images]
