@@ -4,7 +4,7 @@
     --primary: #ea87dd;
     --primary-variant: #ea87dd;;
     --secondary: #141414;
-    --selection-color: #d680db;
+    --selection-color:#ea87dd;
     --font-color: #303030;
 }
 
@@ -15,5 +15,5 @@
     --primary-variant: #ea87dd;;
     --secondary: #eeeeee;
     --font-color: #b6b6b6;
-    --selection-color: #d680db;
+    --selection-color: #ea87dd;
 }
