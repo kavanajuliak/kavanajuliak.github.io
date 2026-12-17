@@ -1,19 +1,19 @@
 :root {
     --bg-color: #eeeeee;
     --bg-variant: #dbdcdf;
-    --primary: #141414;
-    --primary-variant: #141414;
+    --primary: #ea87dd;
+    --primary-variant: #ea87dd;;
     --secondary: #141414;
-    --selection-color: #eeeeee;
+    --selection-color: #d680db;
     --font-color: #303030;
 }
 
 .dark {
     --bg-color: #141414;
     --bg-variant: #141414;
-    --primary: #eeeeee;
-    --primary-variant: #dbdcdf;
+    --primary: #ea87dd;
+    --primary-variant: #ea87dd;;
     --secondary: #eeeeee;
     --font-color: #b6b6b6;
-    --selection-color: #303030;
+    --selection-color: #d680db;
 }
