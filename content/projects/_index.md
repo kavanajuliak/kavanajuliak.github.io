@@ -18,6 +18,6 @@ What does it really take for a citizen to navigate India's social protection sys
 A group field-based research project on how water infrastructure has come about across housing settlements in Laggere, and how people and households experience it day to day. We researched the multiplicity of water infrastructure across housing settlements in Laggere, the reasons for its emergence, and the lived experience of individuals and households Within this context, the argument reframes infrastructure within this contexxt, as well as providing a theoretical base for understanding people's infrastructural coping capacities.
 
 ### Last Mile Connectivity for Sustainable Urban Mobility: The Pune Metro Case
-* · September 2023 – April 2024*
+*Symbiosis School of Economics, September 2023 – April 2024*
 
 Research with government officials, transportation experts and local communities on user behavior and transport infrastructure for the Pune Metro, with actionable recommendations for improving transport systems within the Pune and Pimpri-Chinchwad municipal boundaries.
